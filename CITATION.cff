@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you refer to the materials in this repository, please cite it using the metadata below."
+title: "Rational points on the conductor-23 twisted cyclotomic curve"
+authors:
+  - alias: "hiroya4210"
+repository-code: "https://github.com/hiroya4210/D23-Rational-Points"
+url: "https://github.com/hiroya4210/D23-Rational-Points"
+type: software
